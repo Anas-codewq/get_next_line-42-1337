@@ -53,6 +53,7 @@ include the header file in `main.c` :
 - Linux manual pages : `man 2 read`.
 - 42 `get_next_line` subject PDF.
 - Discussions with my peers
+- https://suspectedoceano.notion.site/get_next_line-b3fa44d60dc24817bfd6a642183a93a0
 
 ### Use of AI
 
